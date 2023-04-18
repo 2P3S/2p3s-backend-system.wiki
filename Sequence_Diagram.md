@@ -1,4 +1,3 @@
-# Sequence Diagram
 ~~지난번 회의 때 자료~~
 ``` mermaid
 sequenceDiagram
