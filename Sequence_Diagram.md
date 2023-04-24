@@ -1,3 +1,5 @@
+~~지난번 회의 때 자료~~
+``` mermaid
 sequenceDiagram
 	participant invitedUser
 	participant firstUser
@@ -30,3 +32,4 @@ sequenceDiagram
 	Note right of DB: room에 user 정보 추가
 	DB->>HTTPServer: roomid, userList 반환
 	HTTPServer->>invitedUser: roomid, userList 반환
+```
